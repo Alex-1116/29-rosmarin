@@ -1,0 +1,40 @@
+{
+  "name": "project-rosmarin",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "dev": "next dev --turbopack",
+    "build": "next build",
+    "start": "next start",
+    "lint": "next lint",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "commit": "git add . && git-cz"
+  },
+  "dependencies": {
+    "git-cz": "^4.9.0",
+    "gsap": "^3.12.7",
+    "js-sha256": "^0.11.0",
+    "lenis": "^1.2.3",
+    "mongodb": "^6.15.0",
+    "mongoose": "^8.13.1",
+    "next": "15.2.8",
+    "react": "^19.0.0",
+    "react-dom": "^19.0.0",
+    "sass": "^1.86.0"
+  },
+  "devDependencies": {
+    "@eslint/eslintrc": "^3",
+    "@tailwindcss/postcss": "^4.0.17",
+    "@types/node": "^20",
+    "@types/react": "^19",
+    "@types/react-dom": "^19",
+    "@webgpu/types": "^0.1.67",
+    "daisyui": "^5.0.12",
+    "eslint": "^9",
+    "eslint-config-next": "15.2.4",
+    "tailwindcss": "^4.0.17",
+    "typescript": "^5",
+    "vitest": "^2.1.8"
+  }
+}
